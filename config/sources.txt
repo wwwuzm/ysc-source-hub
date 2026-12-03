@@ -31,3 +31,12 @@ https://www.yingm.cc/dm/dm.json
 https://4708.kstore.space/omg/hollo.json
 https://9877.kstore.space/AnotherD/api.json
 https://9280.kstore.space/wex.json
+
+# ---- 标准CMS接口订阅（LibreTV格式，不含jar依赖，最稳定）----
+https://gist.githubusercontent.com/GitHubLang/5f7978a2402f8ec95e10529f6c2ab9eb/raw/sources.json
+
+# ---- 直接的标准CMS接口（api.php/provide/vod，影视仓原生支持）----
+https://cj.lziapi.com/api.php/provide/vod
+https://api.apibdzy.com/api.php/provide/vod
+https://api.guangsuapi.com/api.php/provide/vod
+https://jyzyapi.com/api.php/provide/vod

@@ -1,524 +1,876 @@
 {
-  "generated_at": "2026-12-03 20:32:36 CST",
-  "seed_count": 25,
-  "extracted": 169,
-  "static_passed": 169,
-  "available": 120,
-  "rejected_count": 0,
+  "generated_at": "2026-12-03 20:52:17 CST",
+  "seed_count": 30,
+  "extracted": 173,
+  "static_passed": 4,
+  "available": 3,
+  "rejected_count": 170,
   "fallback_used": false,
-  "links": [
-    {
-      "name": "gh-proxy(raw)",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/wwwuzm/ysc-source-hub/main/docs/config.json",
-      "note": "推荐，国内访问快"
-    },
-    {
-      "name": "ghfast(raw)",
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/wwwuzm/ysc-source-hub/main/docs/config.json",
-      "note": "备用加速"
-    },
-    {
-      "name": "jsDelivr CDN",
-      "url": "https://cdn.jsdelivr.net/gh/wwwuzm/ysc-source-hub@main/docs/config.json",
-      "note": "CDN，稳定性好"
-    },
-    {
-      "name": "fastly CDN",
-      "url": "https://fastly.jsdelivr.net/gh/wwwuzm/ysc-source-hub@main/docs/config.json",
-      "note": "jsDelivr备用节点"
-    },
-    {
-      "name": "gh-proxy(master)",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/wwwuzm/ysc-source-hub/master/docs/config.json",
-      "note": "分支名备用"
-    },
-    {
-      "name": "GitHub Pages",
-      "url": "https://wwwuzm.github.io/ysc-source-hub/config.json",
-      "note": "原生域名，电视若可直连 github.io 用这个"
-    }
-  ],
+  "links": [],
   "sites": [
     {
-      "name": " 🅱‍哔哩┃合集🅱‍",
-      "api": "csp_BiliGuard"
+      "name": "光速资源",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod"
     },
+    {
+      "name": "百度资源",
+      "api": "https://api.apibdzy.com/api.php/provide/vod"
+    },
+    {
+      "name": "金鹰资源",
+      "api": "https://jyzyapi.com/api.php/provide/vod"
+    }
+  ],
+  "rejected": [
     {
       "name": "360",
-      "api": "csp_SP360"
-    },
-    {
-      "name": "58┃动漫",
-      "api": "./js/drpy2.min.js"
-    },
-    {
-      "name": "6080电影(XBPQ)",
-      "api": "csp_XBPQ"
-    },
-    {
-      "name": "AliPS",
-      "api": "csp_AliPS"
-    },
-    {
-      "name": "Alist(SP)",
-      "api": "csp_Alist"
-    },
-    {
-      "name": "MV | KTV[jar]",
-      "api": "csp_Iktv"
-    },
-    {
-      "name": "MV | 音悦台[jar]",
-      "api": "csp_Yinyuetai"
-    },
-    {
-      "name": "NyaFun",
-      "api": "./js/drpy.min.js"
-    },
-    {
-      "name": "Up云搜",
-      "api": "csp_Upyunso"
-    },
-    {
-      "name": "乐猪(XBiu)",
-      "api": "csp_XBiu"
-    },
-    {
-      "name": "书籍 | 分享[jar]",
-      "api": "csp_AliShare"
-    },
-    {
-      "name": "低端影视(DRPY)",
-      "api": "http://home.jundie.top:666/JS/dr_py/libs/drpy.min.js"
-    },
-    {
-      "name": "体育 | JRKAN直播[js]",
-      "api": "./lib/drpy.min.js"
-    },
-    {
-      "name": "动漫┃直链",
-      "api": "csp_XPath"
-    },
-    {
-      "name": "动漫┃系列",
-      "api": "csp_Anime1"
-    },
-    {
-      "name": "夸克  | 趣盘搜[jar]",
-      "api": "csp_Funletu"
-    },
-    {
-      "name": "夸克 | 推送",
-      "api": "csp_Quark"
-    },
-    {
-      "name": "夸克 | 盘搜[jar]",
-      "api": "csp_QuarkPanso"
-    },
-    {
-      "name": "宜搜",
-      "api": "csp_Yisou"
-    },
-    {
-      "name": "异界动漫",
-      "api": "csp_Ysj"
-    },
-    {
-      "name": "弹幕 | 115分享[jar]",
-      "api": "csp_P115Share"
-    },
-    {
-      "name": "弹幕 | 4KHDR[jar]",
-      "api": "csp_FourKHDR"
-    },
-    {
-      "name": "弹幕 | HDmoli[jar]",
-      "api": "csp_Moli"
-    },
-    {
-      "name": "弹幕 | PikPak分享[jar]",
-      "api": "csp_PikPakShare"
-    },
-    {
-      "name": "弹幕 | Samba分享[jar]",
-      "api": "csp_SambaShare"
-    },
-    {
-      "name": "弹幕 | UC分享[jar]",
-      "api": "csp_UCShare"
-    },
-    {
-      "name": "弹幕 | 不太灵[jar]",
-      "api": "csp_Bt0"
-    },
-    {
-      "name": "弹幕 | 云盘[jar]",
-      "api": "csp_YunPan"
-    },
-    {
-      "name": "弹幕 | 低端[jar]",
-      "api": "csp_Ddys"
-    },
-    {
-      "name": "弹幕 | 南瓜[jar]",
-      "api": "csp_NanGua"
-    },
-    {
-      "name": "弹幕 | 哔滴[jar]",
-      "api": "csp_Bdys01"
-    },
-    {
-      "name": "弹幕 | 团长[jar]",
-      "api": "csp_TZFile"
-    },
-    {
-      "name": "弹幕 | 天天[jar]",
-      "api": "csp_TTian"
-    },
-    {
-      "name": "弹幕 | 夸克分享[jar]",
-      "api": "csp_QuarkShare"
-    },
-    {
-      "name": "弹幕 | 小盘盘[jar]",
-      "api": "csp_Xpanpan"
-    },
-    {
-      "name": "弹幕 | 影巢[jar]",
-      "api": "csp_Hdh"
-    },
-    {
-      "name": "弹幕 | 新6V[jar]",
-      "api": "csp_Xb6v"
-    },
-    {
-      "name": "弹幕 | 新视觉[jar]",
-      "api": "csp_Xinshijue"
-    },
-    {
-      "name": "弹幕 | 校长[jar]",
-      "api": "csp_XiaoZhang"
-    },
-    {
-      "name": "弹幕 | 玩偶4k[jar]",
-      "api": "csp_Wo4k"
-    },
-    {
-      "name": "弹幕 | 玩偶[jar]",
-      "api": "csp_Wogg"
-    },
-    {
-      "name": "弹幕 | 皮皮虾[jar]",
-      "api": "csp_Ppxzy"
-    },
-    {
-      "name": "弹幕 | 盘Ta[jar]",
-      "api": "csp_Panta"
-    },
-    {
-      "name": "弹幕 | 美剧迷[jar]",
-      "api": "csp_Meijumi"
-    },
-    {
-      "name": "弹幕 | 荐片[jar]",
-      "api": "csp_Jianpian"
-    },
-    {
-      "name": "弹幕 | 表哥[jar]",
-      "api": "csp_Wobg"
-    },
-    {
-      "name": "弹幕 | 资源分享[jar]",
-      "api": "csp_PushShare"
-    },
-    {
-      "name": "弹幕 | 迅雷分享[jar]",
-      "api": "csp_ThunderShare"
-    },
-    {
-      "name": "弹幕 | 高清网[jar]",
-      "api": "csp_Gaoqing"
-    },
-    {
-      "name": "應用商店",
-      "api": "csp_Market"
-    },
-    {
-      "name": "手机 | 推送[jar]",
-      "api": "csp_Push"
-    },
-    {
-      "name": "推送",
-      "api": "csp_PushAgent"
-    },
-    {
-      "name": "推送",
-      "api": "csp_PushGuard"
-    },
-    {
-      "name": "搜索 | TG[jar]",
-      "api": "csp_TGYunPanLocal"
-    },
-    {
-      "name": "搜索 | 豆瓣[jar]",
-      "api": "csp_Douban"
-    },
-    {
-      "name": "搜索 | 豆瓣[js]",
-      "api": "./lib/drpy2.min.js"
-    },
-    {
-      "name": "搜索 | 路飞[js]",
-      "api": "./lib/lf_search3_min.js"
-    },
-    {
-      "name": "樱花动漫",
-      "api": "csp_Ying"
-    },
-    {
-      "name": "次元城",
-      "api": "csp_Cycdm"
+      "api": "csp_SP360",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
       "name": "泥巴(墙)",
-      "api": "csp_Nbys"
+      "api": "csp_Nbys",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "电视 | 直播[js]",
-      "api": "./lib/lf_live_min.js"
+      "name": "Alist(SP)",
+      "api": "csp_Alist",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "磁力 | 影搜[jar]",
-      "api": "csp_YingSo"
+      "name": "乐猪(XBiu)",
+      "api": "csp_XBiu",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "科普 | 急救[jar]",
-      "api": "csp_FirstAid"
+      "name": "6080电影(XBPQ)",
+      "api": "csp_XBPQ",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "网盘 | 88网盘[jar]",
-      "api": "csp_EightEight"
+      "name": "低端影视(DRPY)",
+      "api": "http://home.jundie.top:666/JS/dr_py/libs/drpy.min.js",
+      "reason": "ext指向脚本文件"
     },
     {
-      "name": "网盘 | Alist[js]",
-      "api": "./lib/alist.min.js"
+      "name": "小纸条(新)",
+      "api": "csp_Gitcafe",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "网盘 | LIBVIO[jar]",
-      "api": "csp_Libvio"
+      "name": "找资源",
+      "api": "csp_Zhaozy",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "网盘 | TG搜索[jar]",
-      "api": "csp_TGYunPan"
+      "name": "Up云搜",
+      "api": "csp_Upyunso",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "网盘 | 云盘[jar]",
-      "api": "csp_YunPanOne"
+      "name": "宜搜",
+      "api": "csp_Yisou",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "网盘 | 千帆[jar]",
-      "api": "csp_Qianfan"
+      "name": "AliPS",
+      "api": "csp_AliPS",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "网盘 | 大盘搜[jar]",
-      "api": "csp_DaPanSo"
+      "name": "推送",
+      "api": "csp_PushAgent",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "网盘 | 小云[jar]",
-      "api": "csp_YunSo"
+      "name": "搜索 | 豆瓣[js]",
+      "api": "./lib/drpy2.min.js",
+      "reason": "ext指向脚本文件"
     },
     {
-      "name": "网盘 | 混合盘[jar]",
-      "api": "csp_HunHePan"
-    },
-    {
-      "name": "网盘 | 皮卡搜[jar]",
-      "api": "csp_PikaSo"
-    },
-    {
-      "name": "网盘 | 盘友圈",
-      "api": "csp_Panyq"
-    },
-    {
-      "name": "网盘 | 秒搜[jar]",
-      "api": "csp_MiaoSou"
-    },
-    {
-      "name": "视频 | Youtube[jar]",
-      "api": "csp_Youtube"
+      "name": "搜索 | 路飞[js]",
+      "api": "./lib/lf_search3_min.js",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
       "name": "路飞 | 磁力[js]",
-      "api": "./lib/lf_p2p2_min.js"
+      "api": "./lib/lf_p2p2_min.js",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "电视 | 直播[js]",
+      "api": "./lib/lf_live_min.js",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "搜索 | 豆瓣[jar]",
+      "api": "csp_Douban",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "搜索 | TG[jar]",
+      "api": "csp_TGYunPanLocal",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "视频 | Youtube[jar]",
+      "api": "csp_Youtube",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "科普 | 急救[jar]",
+      "api": "csp_FirstAid",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
       "name": "配置 | 中心[jar]",
-      "api": "csp_Config"
-    },
-    {
-      "name": "阿里 | up云搜[jar]",
-      "api": "csp_UpYun"
-    },
-    {
-      "name": "阿里 | 七夜[jar]",
-      "api": "csp_Dovx"
-    },
-    {
-      "name": "阿里 | 小紙條[jar]",
-      "api": "csp_XiaoZhiTiao"
-    },
-    {
-      "name": "阿里 | 找資源[jar]",
-      "api": "csp_Zhaozy"
-    },
-    {
-      "name": "阿里 | 易搜[jar]",
-      "api": "csp_YiSo"
-    },
-    {
-      "name": "阿里 | 盘搜[jar]",
-      "api": "csp_PanSou"
-    },
-    {
-      "name": "阿里 | 盤搜索[jar]",
-      "api": "csp_PanSearch"
-    },
-    {
-      "name": "阿里 | 纸条[jar]",
-      "api": "csp_Gitcafe"
+      "api": "csp_Config",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
       "name": "音频 | 酷狗[jar]",
-      "api": "csp_Kugou"
+      "api": "csp_Kugou",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "🅱哔哩┃影视🅱",
-      "api": "csp_BiliYsGuard"
+      "name": "MV | KTV[jar]",
+      "api": "csp_Iktv",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "🅱️哔哩┃直播🅱️",
-      "api": "csp_LiveAiBiLiGuard"
+      "name": "MV | 音悦台[jar]",
+      "api": "csp_Yinyuetai",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "🌐WWE┃体育🌐",
-      "api": "csp_SportAiWweGuard"
+      "name": "书籍 | 分享[jar]",
+      "api": "csp_AliShare",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "🌐八八┃体育🌐",
-      "api": "csp_SportAiKanqiuGuard"
+      "name": "弹幕 | 荐片[jar]",
+      "api": "csp_Jianpian",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "🌐咖啡┃体育🌐",
-      "api": "csp_SportAiKaFeiGuard"
+      "name": "弹幕 | 哔滴[jar]",
+      "api": "csp_Bdys01",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "🌐球通┃体育🌐",
-      "api": "csp_SportAiKanQiuTongGuard"
+      "name": "弹幕 | 天天[jar]",
+      "api": "csp_TTian",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "🌐瓜子┃体育🌐",
-      "api": "csp_SportAiGuaZiGuard"
+      "name": "弹幕 | 南瓜[jar]",
+      "api": "csp_NanGua",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "🌐飞球┃体育🌐",
-      "api": "csp_SportAiFeiQiuGuard"
+      "name": "弹幕 | 资源分享[jar]",
+      "api": "csp_PushShare",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "🍉漫剧┃小猫🍉",
-      "api": "csp_ManJuAiQiMaoGuard"
+      "name": "弹幕 | PikPak分享[jar]",
+      "api": "csp_PikPakShare",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "🍉漫剧┃小龙🍉",
-      "api": "csp_ManJuAiHuoLongGuard"
+      "name": "弹幕 | 迅雷分享[jar]",
+      "api": "csp_ThunderShare",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "🍉漫短┃小喜🍉",
-      "api": "csp_ManJuAiXiFanGuard"
+      "name": "弹幕 | 夸克分享[jar]",
+      "api": "csp_QuarkShare",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "🍉漫短┃小红🍉",
-      "api": "csp_ManJuAiHongGuoGuard"
+      "name": "弹幕 | 115分享[jar]",
+      "api": "csp_P115Share",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "🍉漫短┃小马🍉",
-      "api": "csp_ManJuAiHeMaGuard"
+      "name": "弹幕 | UC分享[jar]",
+      "api": "csp_UCShare",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "🍉短剧┃好看🍉",
-      "api": "csp_DuanJuAiHaoKanGuard"
+      "name": "弹幕 | Samba分享[jar]",
+      "api": "csp_SambaShare",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "🍉短剧┃小猫🍉",
-      "api": "csp_DuanJuAiQiMiaoGuard"
+      "name": "弹幕 | 玩偶[jar]",
+      "api": "csp_Wogg",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "🍉短剧┃小薇🍉",
-      "api": "csp_DuanJuAiWeiGuanGuard"
+      "name": "弹幕 | 表哥[jar]",
+      "api": "csp_Wobg",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "🍉短剧┃星星🍉",
-      "api": "csp_DuanJuAiXingYaGuard"
+      "name": "弹幕 | 新视觉[jar]",
+      "api": "csp_Xinshijue",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "🎃‍小红┃听书🎃",
-      "api": "csp_BookHongGuoGuard"
+      "name": "弹幕 | HDmoli[jar]",
+      "api": "csp_Moli",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "🎃‍小马┃听书🎃",
-      "api": "csp_BookHeMaGuard"
+      "name": "弹幕 | 不太灵[jar]",
+      "api": "csp_Bt0",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "🎃‍悦庭┃听书🎃",
-      "api": "csp_BookAiYueTingGuard"
+      "name": "弹幕 | 低端[jar]",
+      "api": "csp_Ddys",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "🎃‍爱上┃听书🎃",
-      "api": "csp_BookAi23TingShuGuard"
+      "name": "弹幕 | 美剧迷[jar]",
+      "api": "csp_Meijumi",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "弹幕 | 皮皮虾[jar]",
+      "api": "csp_Ppxzy",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "弹幕 | 新6V[jar]",
+      "api": "csp_Xb6v",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "弹幕 | 4KHDR[jar]",
+      "api": "csp_FourKHDR",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "弹幕 | 校长[jar]",
+      "api": "csp_XiaoZhang",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "弹幕 | 团长[jar]",
+      "api": "csp_TZFile",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "弹幕 | 影巢[jar]",
+      "api": "csp_Hdh",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "弹幕 | 盘Ta[jar]",
+      "api": "csp_Panta",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "弹幕 | 云盘[jar]",
+      "api": "csp_YunPan",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "弹幕 | 玩偶4k[jar]",
+      "api": "csp_Wo4k",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "弹幕 | 小盘盘[jar]",
+      "api": "csp_Xpanpan",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "弹幕 | 高清网[jar]",
+      "api": "csp_Gaoqing",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "网盘 | TG搜索[jar]",
+      "api": "csp_TGYunPan",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "磁力 | 影搜[jar]",
+      "api": "csp_YingSo",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "网盘 | 盘友圈",
+      "api": "csp_Panyq",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "网盘 | 88网盘[jar]",
+      "api": "csp_EightEight",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "网盘 | 皮卡搜[jar]",
+      "api": "csp_PikaSo",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "网盘 | 混合盘[jar]",
+      "api": "csp_HunHePan",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "网盘 | 秒搜[jar]",
+      "api": "csp_MiaoSou",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "网盘 | LIBVIO[jar]",
+      "api": "csp_Libvio",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "网盘 | 大盘搜[jar]",
+      "api": "csp_DaPanSo",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "网盘 | 千帆[jar]",
+      "api": "csp_Qianfan",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "网盘 | 小云[jar]",
+      "api": "csp_YunSo",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "网盘 | 云盘[jar]",
+      "api": "csp_YunPanOne",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "阿里 | 小紙條[jar]",
+      "api": "csp_XiaoZhiTiao",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "阿里 | 七夜[jar]",
+      "api": "csp_Dovx",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "阿里 | 盤搜索[jar]",
+      "api": "csp_PanSearch",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "阿里 | 易搜[jar]",
+      "api": "csp_YiSo",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "阿里 | 盘搜[jar]",
+      "api": "csp_PanSou",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "阿里 | up云搜[jar]",
+      "api": "csp_UpYun",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "夸克  | 趣盘搜[jar]",
+      "api": "csp_Funletu",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "夸克 | 盘搜[jar]",
+      "api": "csp_QuarkPanso",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "夸克 | 推送",
+      "api": "csp_Quark",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "手机 | 推送[jar]",
+      "api": "csp_Push",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "体育 | JRKAN直播[js]",
+      "api": "./lib/drpy.min.js",
+      "reason": "ext指向脚本文件"
+    },
+    {
+      "name": "网盘 | Alist[js]",
+      "api": "./lib/alist.min.js",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "應用商店",
+      "api": "csp_Market",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "58┃动漫",
+      "api": "./js/drpy2.min.js",
+      "reason": "ext指向脚本文件"
+    },
+    {
+      "name": "次元城",
+      "api": "csp_Cycdm",
+      "reason": "依赖spider/jar脚本"
+    },
+    {
+      "name": "NyaFun",
+      "api": "./js/drpy.min.js",
+      "reason": "ext指向脚本文件"
+    },
+    {
+      "name": "动漫┃系列",
+      "api": "csp_Anime1",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "异界动漫",
+      "api": "csp_Ysj",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "樱花动漫",
+      "api": "csp_Ying",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "动漫┃直链",
+      "api": "csp_XPath",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🐮【免费分享】🐮",
+      "api": "csp_NewDouBanGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🐮配置┃中心🐮",
+      "api": "csp_PanConfigGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🐮我的┃网盘🐮",
+      "api": "csp_MyPanGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💓花卷┃4K💓‍",
+      "api": "csp_AiNewHuaJuanGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💓‍玩偶┃4K💓‍",
+      "api": "csp_AiNewWoggGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💓‍观影┃4K💓‍",
+      "api": "csp_AiNewGuanYingGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💓‍七味┃4K💓‍",
+      "api": "csp_AiQwMkvGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💓盘库┃4K💓",
+      "api": "csp_AiNewPianKuGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💓虎斑┃4K💓",
+      "api": "csp_AiNewHuBanGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💓木偶┃4K💓",
+      "api": "csp_AiNewMuOuGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💓多多┃4K💓",
+      "api": "csp_AiNewDuoDuoGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💓快影┃4K💓",
+      "api": "csp_AiNewKuaiYingGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💓蜡笔┃4K💓",
+      "api": "csp_AiNewLaBiGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💓剧透┃4K💓",
+      "api": "csp_AiNewJuTouGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💓立播┃4K💓",
+      "api": "csp_AiNewLibvioGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💓‍原盘┃4K💓‍",
+      "api": "csp_AiNewZhiNan4KGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💓‍蜗牛┃4K💓‍",
+      "api": "csp_AiNewWoNiu4KGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💓盘迷┃4K💓",
+      "api": "csp_AiPan1MeGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💓逸动┃4K💓",
+      "api": "csp_AiNewYiDong4KGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💥韩剧┃秒播💥",
+      "api": "csp_WexAiHanXiaoQuanGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💥瓜子┃秒播💥",
+      "api": "csp_WexAiGuaZiGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💥独播┃秒播💥",
+      "api": "csp_WexAiDuBoKuGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💥闪电┃秒播💥",
+      "api": "csp_WexAiYueYueGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💥文才┃秒播💥",
+      "api": "csp_WexAiWenCaiGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💥小枫┃秒播💥",
+      "api": "csp_WexFengYe4KGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💥贱片┃秒播💥",
+      "api": "csp_WexAiJianPianGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💥下饭┃秒播💥",
+      "api": "csp_WexAiJuXiaFanGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💥师兄┃秒播💥",
+      "api": "csp_WexAppV7Guard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💥伊影┃秒播💥",
+      "api": "csp_WexAiYiYsGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💥热播┃秒播💥",
+      "api": "csp_WexAiReBoGuard",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
       "name": "🎇伯伯┃秒播🎇",
-      "api": "csp_WexAiBoBoGuard"
+      "api": "csp_WexAiBoBoGuard",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
       "name": "🎇爱看┃采集🎇",
-      "api": "csp_WexAiIkanBotGuard"
+      "api": "csp_WexAiIkanBotGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🐯‍虎牙┃直播🐯‍",
+      "api": "csp_LiveAiHuYaGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🐳斗鱼┃直播🐳",
+      "api": "csp_LiveAiDouYuGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🅱️哔哩┃直播🅱️",
+      "api": "csp_LiveAiBiLiGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🍉漫短┃小红🍉",
+      "api": "csp_ManJuAiHongGuoGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🍉漫剧┃小龙🍉",
+      "api": "csp_ManJuAiHuoLongGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🍉漫剧┃小猫🍉",
+      "api": "csp_ManJuAiQiMaoGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🍉漫短┃小喜🍉",
+      "api": "csp_ManJuAiXiFanGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🍉漫短┃小马🍉",
+      "api": "csp_ManJuAiHeMaGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🍉短剧┃好看🍉",
+      "api": "csp_DuanJuAiHaoKanGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🍉短剧┃小猫🍉",
+      "api": "csp_DuanJuAiQiMiaoGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🍉短剧┃星星🍉",
+      "api": "csp_DuanJuAiXingYaGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🍉短剧┃小薇🍉",
+      "api": "csp_DuanJuAiWeiGuanGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🤡共和┃动漫🤡",
+      "api": "csp_AnimeAiGongHeGuoGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🤡稀饭┃动漫🤡",
+      "api": "csp_AnimeXiFanGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🤡次元┃动漫🤡",
+      "api": "csp_AnimeCiYuanChengGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🤡魔都┃动漫🤡",
+      "api": "csp_AnimeAiMoDuGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🎃‍小红┃听书🎃",
+      "api": "csp_BookHongGuoGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🎃‍小马┃听书🎃",
+      "api": "csp_BookHeMaGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🎃‍悦庭┃听书🎃",
+      "api": "csp_BookAiYueTingGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🎃‍爱上┃听书🎃",
+      "api": "csp_BookAi23TingShuGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "👼宝宝┃儿歌👼",
+      "api": "csp_ChildrenAiBaoBaoGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "👼贝贝┃儿歌👼",
+      "api": "csp_ChildrenAiBeiWaGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "👼兔兔┃儿歌👼",
+      "api": "csp_ChildrenAiTuTuGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💃跳舞┃教学💃",
+      "api": "csp_MusicAiTangDouGuard",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
       "name": "🎎戏曲┃秒播🎎",
-      "api": "csp_MusicAiLiYuanGuard"
+      "api": "csp_MusicAiLiYuanGuard",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
-      "name": "🎠九七┃综合🎠",
-      "api": "csp_SoAiPanSooGuard"
-    },
-    {
-      "name": "🎠全盘┃综合🎠",
-      "api": "csp_SoAiQuanPanGuard"
-    },
-    {
-      "name": "🎠卡卡┃综合🎠",
-      "api": "csp_SoKaKaGuard"
-    },
-    {
-      "name": "🎠爱盘┃综合🎠",
-      "api": "csp_SoAiAiPanSoGuard"
-    },
-    {
-      "name": "🎠盘搜┃综合🎠",
-      "api": "csp_SoAiHaiYinGuard"
+      "name": "🎼蜻蜓┃电台🎼",
+      "api": "csp_MusicAiQingTingGuard",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
       "name": "🎼KTV┃音乐🎼",
-      "api": "csp_MusicAiIKtvGuard"
+      "api": "csp_MusicAiIKtvGuard",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
       "name": "🎼小酷┃音乐🎼",
-      "api": "csp_MusicAiKuWoaGuard"
+      "api": "csp_MusicAiKuWoaGuard",
+      "reason": "非标准CMS类型(type=3)"
     },
     {
       "name": "🎼易听┃音乐🎼",
-      "api": "csp_MusicAi163Guard"
+      "api": "csp_MusicAi163Guard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🎼酷听┃音乐🎼",
+      "api": "csp_MusicAiKuWoGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🎼轮回┃舞曲🎼",
+      "api": "csp_MusicAiLunHuiGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🌐飞球┃体育🌐",
+      "api": "csp_SportAiFeiQiuGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🌐瓜子┃体育🌐",
+      "api": "csp_SportAiGuaZiGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🌐球通┃体育🌐",
+      "api": "csp_SportAiKanQiuTongGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🌐八八┃体育🌐",
+      "api": "csp_SportAiKanqiuGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🌐咖啡┃体育🌐",
+      "api": "csp_SportAiKaFeiGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🌐WWE┃体育🌐",
+      "api": "csp_SportAiWweGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💓115┃分享💓‍",
+      "api": "csp_FakeAi115ShareGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💓Emby┃4K💓",
+      "api": "csp_EmbyGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💓Emby001┃4K💓",
+      "api": "csp_EmbyDiyGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "👁️Alist┃DIY👁️",
+      "api": "csp_AListGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "👁️WebDav┃DIY👁️",
+      "api": "csp_WebDAVGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "👁Vod┃DIY👁️",
+      "api": "csp_DiyVodGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🅱哔哩┃影视🅱",
+      "api": "csp_BiliYsGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": " 🅱‍哔哩┃合集🅱‍",
+      "api": "csp_BiliGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🎠盘搜┃综合🎠",
+      "api": "csp_SoAiHaiYinGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🎠九七┃综合🎠",
+      "api": "csp_SoAiPanSooGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🎠爱盘┃综合🎠",
+      "api": "csp_SoAiAiPanSoGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🎠卡卡┃综合🎠",
+      "api": "csp_SoKaKaGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "🎠全盘┃综合🎠",
+      "api": "csp_SoAiQuanPanGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "推送",
+      "api": "csp_PushGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "非凡资源",
+      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "reason": "无有效视频数据或超时"
     }
-  ],
-  "rejected": []
+  ]
 }

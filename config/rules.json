@@ -18,6 +18,8 @@
   "request_timeout": 12,
   "max_workers": 16,
   "min_videos": 1,
-  "keep_unknown": true,
-  "max_sites": 120
+  "keep_unknown": false,
+  "max_sites": 120,
+  "only_standard_cms": true,
+  "_only_standard_cms_note": "true=只保留影视仓可直接解析的标准HTTP CMS接口(type=1)，彻底剔除依赖jar/js/spider的插件源，避免加载JAR失败"
 }

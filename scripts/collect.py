@@ -204,6 +204,18 @@ def extract_sites(data, origin: str, depth: int = 0, timeout: int = 12) -> list[
                     sites.append(s)
             return sites
 
+        # LibreTV 订阅格式：{"sources": [{"name":..., "url": "api.php/provide/vod"}]}
+        if "sources" in data and isinstance(data["sources"], list):
+            for s in data["sources"]:
+                if isinstance(s, dict) and s.get("url"):
+                    sites.append({
+                        "name": s.get("name", ""),
+                        "api": s["url"],
+                        "type": 1,
+                        "_origin": origin,
+                    })
+            return sites
+
         if "api" in data:
             s = dict(data)
             s["_origin"] = origin
@@ -240,11 +252,32 @@ def static_filter(site: dict, rules: dict, blacklist: list[str]) -> tuple[bool, 
     api = str(site.get("api", site.get("url", "")))
     origin = str(site.get("_origin", ""))
 
-    # spider / 插件源（如 csp_xxx）影视仓原生支持，无法 HTTP 探测但可保留，
-    # 仅通过名称关键词过滤。是否保留由 keep_unknown 控制。
+    # 严格模式：只保留影视仓可直接解析的标准 HTTP CMS 接口。
+    # 插件源（csp_xxx / type=3 / .js / .jar / spider）依赖外部脚本库，
+    # 导入单仓配置后影视仓会因缺少脚本而报"加载 JAR 失败"，必须剔除。
     is_http = api.startswith(("http://", "https://"))
-    if not is_http and not rules.get("keep_unknown", False):
-        return False, "非HTTP接口"
+
+    if rules.get("only_standard_cms", False):
+        stype = str(site.get("type", "1"))
+        # 顶层带 spider/jar 字段 → 依赖脚本，剔除
+        if site.get("spider") or site.get("jar"):
+            return False, "依赖spider/jar脚本"
+        # ext 是字符串且指向脚本文件 → 剔除
+        ext = site.get("ext")
+        if isinstance(ext, str) and ext.strip().lower().endswith((".js", ".jar")):
+            return False, "ext指向脚本文件"
+        # type 非 1（0/1 是标准 CMS，3/4 是插件）→ 剔除
+        if stype not in {"0", "1"}:
+            return False, f"非标准CMS类型(type={stype})"
+        # api 非 http → 剔除
+        if not is_http:
+            return False, "非HTTP接口"
+        # api 指向脚本文件 → 剔除
+        if api.lower().endswith((".js", ".jar", ".txt")):
+            return False, "api指向脚本文件"
+    else:
+        if not is_http and not rules.get("keep_unknown", False):
+            return False, "非HTTP接口"
 
     # 名称关键词（VIP / 会员 / 验证码 / 付费 …）
     hit = hit_keywords(name + " " + api, rules["block_name_keywords"])
@@ -280,12 +313,11 @@ def static_filter(site: dict, rules: dict, blacklist: list[str]) -> tuple[bool, 
 def probe_site(site: dict, rules: dict) -> tuple[str, str, int]:
     """返回 (状态, 说明, 视频条数)。状态: ok / dead / blocked。"""
     api = str(site.get("api", site.get("url", ""))).strip()
-    # 插件源（如 csp_xxx）由影视仓内置 spider 解析，无独立 HTTP 地址可探测；
-    # 以 .js/.txt/.json 结尾的多为脚本文件而非 CMS 接口。这两类静态规则已过滤名称，
-    # 这里直接视为可用，避免把脚本当接口探测而误杀。
-    is_script = api.lower().endswith((".js", ".txt", ".json"))
-    if not api.startswith(("http://", "https://")) or is_script:
-        return "ok", "插件/脚本源(名称规则已过滤)", 0
+    # 严格模式下所有源都必须是真实 HTTP CMS 接口，非 HTTP 一律不可用。
+    if not api.startswith(("http://", "https://")):
+        if rules.get("only_standard_cms", False):
+            return "dead", "非HTTP接口(严格模式)", 0
+        return "ok", "插件源(名称规则已过滤)", 0
     sep = "&" if "?" in api else "?"
     timeout = rules["request_timeout"]
     keywords = rules["probe_keywords"] or [""]
