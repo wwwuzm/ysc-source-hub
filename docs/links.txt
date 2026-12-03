@@ -1,0 +1,20 @@
+影视仓配置地址（从上往下依次尝试，哪个能加载用哪个）
+============================================================
+
+[1] gh-proxy(raw)  - 推荐，国内访问快
+https://gh-proxy.com/https://raw.githubusercontent.com/yourname/ysc-source-hub/main/docs/config.json
+
+[2] ghfast(raw)  - 备用加速
+https://ghfast.top/https://raw.githubusercontent.com/yourname/ysc-source-hub/main/docs/config.json
+
+[3] jsDelivr CDN  - CDN，稳定性好
+https://cdn.jsdelivr.net/gh/yourname/ysc-source-hub@main/docs/config.json
+
+[4] fastly CDN  - jsDelivr备用节点
+https://fastly.jsdelivr.net/gh/yourname/ysc-source-hub@main/docs/config.json
+
+[5] gh-proxy(master)  - 分支名备用
+https://gh-proxy.com/https://raw.githubusercontent.com/yourname/ysc-source-hub/master/docs/config.json
+
+[6] GitHub Pages  - 原生域名，电视若可直连 github.io 用这个
+https://yourname.github.io/ysc-source-hub/config.json

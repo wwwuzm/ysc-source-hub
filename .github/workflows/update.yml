@@ -1,0 +1,65 @@
+name: 每日更新影视仓源
+
+on:
+  # 每天北京时间 06:00 / 18:00 各采集一次（UTC 时间减 8 小时）
+  schedule:
+    - cron: '0 22 * * *'
+    - cron: '0 10 * * *'
+  # 允许在 Actions 页面手动点击触发
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ysc-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 设置 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: 安装依赖
+        run: pip install -r requirements.txt
+
+      - name: 采集 / 探测 / 过滤
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: python scripts/collect.py
+
+      - name: 生成采集摘要
+        run: |
+          echo "## 影视仓源自动采集报告" >> $GITHUB_STEP_SUMMARY
+          echo "- 采集时间: $(date '+%Y-%m-%d %H:%M:%S') UTC" >> $GITHUB_STEP_SUMMARY
+          python - <<'PY' >> $GITHUB_STEP_SUMMARY
+          import json
+          r = json.load(open('docs/report.json', encoding='utf-8'))
+          print(f"- 提取站点: {r['extracted']}")
+          print(f"- 规则过滤后: {r['static_passed']}")
+          print(f"- 最终可用: **{r['available']}**")
+          print(f"- 剔除: {r['rejected_count']}")
+          if r.get('fallback_used'):
+              print("> ⚠️ 本次无可用源，已沿用上次配置")
+          PY
+
+      - name: 提交更新
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/config.json docs/report.json docs/links.txt
+          if git diff --cached --quiet; then
+            echo "无变化，跳过提交"
+          else
+            git commit -m "chore: 自动更新影视仓源 ($(date -u '+%Y-%m-%d %H:%M'))"
+            git push
+          fi

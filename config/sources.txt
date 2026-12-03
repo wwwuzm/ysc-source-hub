@@ -1,0 +1,33 @@
+# 候选影视仓接口地址（种子）
+# 每行一条，# 开头为注释。脚本会访问这些地址，解析出里面的站点 API 再做探测。
+# 这是"公开仓库"采集的起点：这些接口合集本身也会聚合出大量站点。
+# 你可以自由增删。
+
+# ---- 多仓索引（脚本会自动展开里面的子配置）----
+https://gh-proxy.com/https://raw.githubusercontent.com/wxrjck/-YSC-/refs/heads/main/wx.json
+https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/Tomorrow/master/lmw.json
+https://raw.githubusercontent.com/tushen6/Tomorrow/master/tvbox.json
+
+# ---- 单仓接口 ----
+http://www.饭太硬.net/tv
+http://饭太硬.top/tv
+https://www.饭太硬.com/tv
+http://肥猫.net/
+http://肥猫.com
+http://我不是.摸鱼儿.top
+http://我不是.摸鱼儿.com
+http://tvbox.王二小放牛娃.top
+http://home.jundie.top:81/top98.json
+https://gitlab.com/duomv/dzhipy/-/raw/main/index.json
+https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer
+http://cdn.qiaoji8.com/tvbox.json
+https://fmbox.cc
+https://5196.app/jar/ysc.json
+https://notabug.org/imbig66/tv-spider-man/raw/master/%E9%85%8D%E7%BD%AE/0801.json
+https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json
+https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json
+https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/main/001.json
+https://www.yingm.cc/dm/dm.json
+https://4708.kstore.space/omg/hollo.json
+https://9877.kstore.space/AnotherD/api.json
+https://9280.kstore.space/wex.json

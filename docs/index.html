@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>影视仓源 · 自动采集</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+         background: #f6f7f9; color: #1f2329; line-height: 1.6; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 32px 20px 60px; }
+  h1 { font-size: 26px; margin: 0 0 6px; }
+  .sub { color: #646a73; margin: 0 0 24px; font-size: 14px; }
+  .card { background: #fff; border: 1px solid #e5e6eb; border-radius: 10px;
+          padding: 20px; margin-bottom: 18px; }
+  .card h2 { font-size: 16px; margin: 0 0 14px; }
+  .linkbox { display: flex; gap: 8px; flex-wrap: wrap; }
+  .linkbox input { flex: 1; min-width: 260px; padding: 10px 12px; border: 1px solid #dcdfe6;
+                   border-radius: 6px; font-size: 13px; background: #fafbfc; }
+  button { padding: 10px 18px; border: 0; border-radius: 6px; background: #2563eb;
+           color: #fff; font-size: 13px; cursor: pointer; }
+  button:hover { background: #1d4ed8; }
+  .linkrow { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; flex-wrap: wrap; }
+  .linkrow .num { flex: 0 0 24px; height: 24px; line-height: 24px; text-align: center;
+                  background: #2563eb; color: #fff; border-radius: 50%; font-size: 12px; }
+  .linkrow input { flex: 1; min-width: 240px; padding: 8px 10px; border: 1px solid #dcdfe6;
+                   border-radius: 6px; font-size: 12px; background: #fafbfc; }
+  .linkrow .badge { font-size: 11px; color: #646a73; }
+  .linkrow button.sm { padding: 8px 12px; }
+  .stats { display: flex; gap: 12px; flex-wrap: wrap; }
+  .stat { flex: 1; min-width: 120px; background: #f7f9fc; border-radius: 8px; padding: 14px; text-align: center; }
+  .stat b { display: block; font-size: 24px; color: #2563eb; }
+  .stat span { font-size: 12px; color: #646a73; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #f0f1f3; }
+  th { color: #646a73; font-weight: 600; }
+  td.api { color: #4e5969; word-break: break-all; max-width: 460px; }
+  .tag { display: inline-block; padding: 1px 7px; border-radius: 4px; font-size: 11px;
+         background: #e8f3ff; color: #2563eb; }
+  .tag.spider { background: #f2f3f5; color: #646a73; }
+  .tip { font-size: 13px; color: #646a73; }
+  .warn { background: #fff8e6; border-color: #ffe0a3; color: #8a6d1f; }
+  code { background: #f2f3f5; padding: 1px 5px; border-radius: 4px; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>影视仓源 · 自动采集</h1>
+  <p class="sub">每日自动采集公开接口，剔除 VIP / 付费 / 验证码 / 失效源，生成可直接导入影视仓的单仓配置。</p>
+
+  <div class="card">
+    <h2>① 影视仓配置地址（从上往下试，哪个能加载用哪个）</h2>
+    <div id="links"><p class="tip">加载中…</p></div>
+    <p class="tip" style="margin:12px 0 0">影视仓 → 设置 → 配置地址 → 粘贴链接 → 确定。电视连不上 github.io 就用带 <code>gh-proxy</code> / <code>ghfast</code> / <code>jsdelivr</code> 的加速地址。</p>
+  </div>
+
+  <div class="card">
+    <h2>② 采集概况</h2>
+    <div class="stats">
+      <div class="stat"><b id="s1">-</b><span>可用源</span></div>
+      <div class="stat"><b id="s2">-</b><span>提取站点</span></div>
+      <div class="stat"><b id="s3">-</b><span>已剔除</span></div>
+      <div class="stat"><b id="s4">-</b><span>更新时间</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>③ 可用源清单</h2>
+    <table>
+      <thead><tr><th style="width:34%">名称</th><th>接口</th><th style="width:12%">类型</th></tr></thead>
+      <tbody id="list"><tr><td colspan="3">加载中…</td></tr></tbody>
+    </table>
+  </div>
+
+  <div class="card warn">
+    <b>说明</b>
+    <p class="tip" style="margin:8px 0 0">
+      插件源（csp_/drpy 等）由影视仓内置解析器加载，脚本按名称规则过滤，无法逐个验证播放；
+      HTTP 接口源会实际请求探测，只保留能返回视频数据的地址。
+      源地址来自公开网络，仅供个人学习研究，请遵守当地法律法规，请勿用于商业用途。
+    </p>
+  </div>
+</div>
+
+<script>
+function copyVal(el) {
+  el.select();
+  navigator.clipboard.writeText(el.value).then(() => alert('已复制配置地址'));
+}
+fetch('report.json?t=' + Date.now()).then(r => r.json()).then(async rep => {
+  // 渲染可用的配置直链（加速地址优先）
+  const linksBox = document.getElementById('links');
+  const links = rep.links || [];
+  if (links.length) {
+    linksBox.innerHTML = '';
+    links.forEach((item, i) => {
+      const row = document.createElement('div');
+      row.className = 'linkrow';
+      const input = document.createElement('input');
+      input.readOnly = true;
+      input.value = item.url;
+      const btn = document.createElement('button');
+      btn.className = 'sm';
+      btn.textContent = '复制';
+      btn.onclick = () => copyVal(input);
+      row.innerHTML = `<span class="num">${i + 1}</span>`;
+      row.appendChild(input);
+      row.appendChild(btn);
+      const badge = document.createElement('span');
+      badge.className = 'badge';
+      badge.textContent = item.name + ' · ' + item.note;
+      row.appendChild(badge);
+      linksBox.appendChild(row);
+    });
+  } else {
+    // 兼容旧报告：从当前域名推导 Pages 直链
+    const base = location.origin + location.pathname.replace(/index\.html?$/, '');
+    linksBox.innerHTML = `<div class="linkrow"><span class="num">1</span>` +
+      `<input id="cfg" readonly value="${base}config.json">` +
+      `<button class="sm" onclick="copyVal(document.getElementById('cfg'))">复制</button></div>`;
+  }
+
+  document.getElementById('s1').textContent = rep.available ?? '-';
+  document.getElementById('s2').textContent = rep.extracted ?? '-';
+  document.getElementById('s3').textContent = rep.rejected_count ?? '-';
+  document.getElementById('s4').textContent = (rep.generated_at || '-').replace(' CST','');
+
+  const cfg = await fetch('config.json?t=' + Date.now()).then(r => r.json());
+  const tb = document.getElementById('list');
+  tb.innerHTML = '';
+  (cfg.sites || []).forEach(s => {
+    const api = s.api || s.url || '';
+    const isHttp = /^https?:\/\//.test(api);
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td>${s.name || ''}</td>` +
+      `<td class="api">${api}</td>` +
+      `<td><span class="tag ${isHttp ? '' : 'spider'}">${isHttp ? 'HTTP' : '插件'}</span></td>`;
+    tb.appendChild(tr);
+  });
+}).catch(() => {
+  document.getElementById('links').innerHTML = '<p class="tip">配置加载失败，请稍后刷新</p>';
+});
+</script>
+</body>
+</html>

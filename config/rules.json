@@ -1,0 +1,23 @@
+{
+  "_comment": "过滤规则。命中任意一条即剔除该源。关键词不区分大小写。",
+  "block_name_keywords": [
+    "VIP", "SVIP", "会员", "付费", "收费", "充值", "购买", "验证码", "验证", "登录", "授权"
+  ],
+  "block_url_keywords": [
+    "vip", "svip", "member", "pay", "vip.video", "captcha", "verify", "login", "auth"
+  ],
+  "block_response_keywords": [
+    "验证码", "请输入验证码", "滑动验证", "人机验证", "请登录", "需要登录",
+    "开通会员", "会员专享", "付费观看", "请充值", "需要授权", "访问密码",
+    "请输入密码", "captcha", "please login", "access denied"
+  ],
+  "block_domain_keywords": [
+    "vip", "pay", "member"
+  ],
+  "probe_keywords": ["你好", "测试"],
+  "request_timeout": 12,
+  "max_workers": 16,
+  "min_videos": 1,
+  "keep_unknown": true,
+  "max_sites": 120
+}
