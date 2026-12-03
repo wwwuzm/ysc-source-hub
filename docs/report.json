@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 20:07:29 CST",
+  "generated_at": "2026-12-03 20:32:36 CST",
   "seed_count": 25,
   "extracted": 169,
   "static_passed": 169,
@@ -9,32 +9,32 @@
   "links": [
     {
       "name": "gh-proxy(raw)",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yourname/ysc-source-hub/main/docs/config.json",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/wwwuzm/ysc-source-hub/main/docs/config.json",
       "note": "推荐，国内访问快"
     },
     {
       "name": "ghfast(raw)",
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/yourname/ysc-source-hub/main/docs/config.json",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/wwwuzm/ysc-source-hub/main/docs/config.json",
       "note": "备用加速"
     },
     {
       "name": "jsDelivr CDN",
-      "url": "https://cdn.jsdelivr.net/gh/yourname/ysc-source-hub@main/docs/config.json",
+      "url": "https://cdn.jsdelivr.net/gh/wwwuzm/ysc-source-hub@main/docs/config.json",
       "note": "CDN，稳定性好"
     },
     {
       "name": "fastly CDN",
-      "url": "https://fastly.jsdelivr.net/gh/yourname/ysc-source-hub@main/docs/config.json",
+      "url": "https://fastly.jsdelivr.net/gh/wwwuzm/ysc-source-hub@main/docs/config.json",
       "note": "jsDelivr备用节点"
     },
     {
       "name": "gh-proxy(master)",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yourname/ysc-source-hub/master/docs/config.json",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/wwwuzm/ysc-source-hub/master/docs/config.json",
       "note": "分支名备用"
     },
     {
       "name": "GitHub Pages",
-      "url": "https://yourname.github.io/ysc-source-hub/config.json",
+      "url": "https://wwwuzm.github.io/ysc-source-hub/config.json",
       "note": "原生域名，电视若可直连 github.io 用这个"
     }
   ],
@@ -118,10 +118,6 @@
     {
       "name": "宜搜",
       "api": "csp_Yisou"
-    },
-    {
-      "name": "小纸条(新)",
-      "api": "csp_Gitcafe"
     },
     {
       "name": "异界动漫",
@@ -252,10 +248,6 @@
       "api": "csp_Push"
     },
     {
-      "name": "找资源",
-      "api": "csp_Zhaozy"
-    },
-    {
       "name": "推送",
       "api": "csp_PushAgent"
     },
@@ -376,6 +368,10 @@
       "api": "csp_XiaoZhiTiao"
     },
     {
+      "name": "阿里 | 找資源[jar]",
+      "api": "csp_Zhaozy"
+    },
+    {
       "name": "阿里 | 易搜[jar]",
       "api": "csp_YiSo"
     },
@@ -386,6 +382,10 @@
     {
       "name": "阿里 | 盤搜索[jar]",
       "api": "csp_PanSearch"
+    },
+    {
+      "name": "阿里 | 纸条[jar]",
+      "api": "csp_Gitcafe"
     },
     {
       "name": "音频 | 酷狗[jar]",
