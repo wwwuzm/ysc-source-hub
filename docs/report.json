@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03 20:53:16 CST",
+  "generated_at": "2026-12-04 18:55:39 CST",
   "seed_count": 30,
-  "extracted": 173,
+  "extracted": 176,
   "static_passed": 4,
   "available": 4,
-  "rejected_count": 169,
+  "rejected_count": 172,
   "fallback_used": false,
   "links": [
     {
@@ -558,6 +558,11 @@
       "reason": "非标准CMS类型(type=3)"
     },
     {
+      "name": "💥咕噜┃秒播💥",
+      "api": "csp_WexAiGuLuGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
       "name": "💥独播┃秒播💥",
       "api": "csp_WexAiDuBoKuGuard",
       "reason": "非标准CMS类型(type=3)"
@@ -580,6 +585,16 @@
     {
       "name": "💥贱片┃秒播💥",
       "api": "csp_WexAiJianPianGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💥苹果┃秒播💥",
+      "api": "csp_WexAiPingGuoGuard",
+      "reason": "非标准CMS类型(type=3)"
+    },
+    {
+      "name": "💥橘汁┃秒播💥",
+      "api": "csp_WexAiJuZhiGuard",
       "reason": "非标准CMS类型(type=3)"
     },
     {
